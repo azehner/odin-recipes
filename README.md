@@ -6,7 +6,7 @@ The Odin Project HTML Foundations Recipe Project. For anyone who is wanting to m
 * HTML
 
 ## How to Run Locally
-1. Clone this repository.
+1. Clone the repository: https://github.com/azehner/odin-recipes
 2. Open the project folder.
 3. Double-click 'index.html' to view it in your browser.
 
